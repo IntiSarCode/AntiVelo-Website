@@ -1,0 +1,23 @@
+nav ul{
+    display:flex;
+    list-style:none;
+    
+
+}
+
+header nav ul{
+    margin-left:100px;
+}
+
+header nav ul li:hover{
+    background-color:rgb(252, 242, 230);
+    border-radius:12px;
+}
+
+header nav ul li{
+    margin:15px;
+    padding:8px;
+}
+header nav ul li a{
+    text-decoration:none;
+}
