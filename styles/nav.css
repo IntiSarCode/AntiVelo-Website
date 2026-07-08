@@ -1,9 +1,15 @@
-nav ul{
+header{
+    display:flex;
+    align-items:center;
+}
+
+header nav ul{
     display:flex;
     list-style:none;
     
 
 }
+
 
 header nav ul{
     margin-left:100px;
