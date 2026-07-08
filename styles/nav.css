@@ -1,10 +1,13 @@
 header{
     display:flex;
+    justify-content: space-between;
     align-items:center;
 }
 
+
 header nav ul{
     display:flex;
+    justify-content: space-between;
     list-style:none;
     
 
@@ -12,7 +15,7 @@ header nav ul{
 
 
 header nav ul{
-    margin-left:100px;
+    margin-left:940px;
 }
 
 header nav ul li:hover{
@@ -21,9 +24,52 @@ header nav ul li:hover{
 }
 
 header nav ul li{
+    
     margin:15px;
     padding:8px;
 }
 header nav ul li a{
     text-decoration:none;
+    color: rgb(21, 107, 204);
 }
+.download{
+    background-color:rgb(51, 51, 252);
+    border-radius:20px;
+    color:rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 25px;
+}
+.download:hover{
+    background-color:rgb(73, 73, 250);
+    border-radius:20px;
+}
+
+.Top{
+    background-color:rgb(255, 238, 213)
+    
+    
+    
+    
+
+}
+
+.Top h1{
+    text-align:center;
+    font-size:100px;
+    margin-bottom:5px;
+}
+
+.Top h3{
+    text-align: center;
+    font-size:50px;
+    margin-top:0px;
+    margin-bottom:20px;
+} 
+
+.Top p{
+    text-align: center;
+    margin-top:5px;
+    font-size:20px;
+    padding:20px;
+}
+
