@@ -109,13 +109,15 @@ header nav ul li a{
 
 .B-background {
     background-color: #f6fafc;
-    width: 370px;
-    height:790px;
+    width: 460px;
+    height:780px;
     padding: 20px;
     border-radius: 20px;
     margin: 30px auto;
-    margin-left:700px;
+    margin-left:950px;
+    margin-top:90px;
     margin-bottom:0px;
+    box-shadow:0px 5px 20px;
     
 }
 
@@ -123,5 +125,21 @@ header nav ul li a{
     font-size:30px;
 }
 
-.start-bottom
+.start-button{
+    background-color:rgb(0, 128, 128);
+    border-radius:10px;
+    width:335px;
+    color:white;
+    font-size:25px;
+    text-align:center;
+    padding:15px;
+    margin-top:230px;
+    margin-left:50px;
+    
+}
+.start-button:hover{
+    background-color:rgb(6, 168, 168);
+    cursor:pointer;
+
+}
 
