@@ -71,18 +71,57 @@ header nav ul li a{
     padding:20px;
 }
 
- 
+ .basic {
+    color:rgb(0, 128, 128);
+     margin: 150px;
+     margin-top: 100px;
+     margin-left:0px;
+     margin-bottom: 0px;
+     font-size: 35px;
+ }
+
+ .Fi{
+    color:rgb(0, 128, 128);
+    font-size:22px;
+    margin-left:85px;
+    margin-top:-31px;
+ }
 
  .zore,.descriptionB1 {
      margin-top: 10px;
-     margin-left:850px;
+     margin-left:0px;
 
  }
+
+.zore{
+    font-size:70px;
+    margin-bottom:0px;
+    margin-top:5px;
+}
 
  .descriptionB1{
-    font-size:22px;
-
+    font-size:25px;
+ }
+ 
+ .basic, .zore, .descriptionB1{
+    margin-top:40px;
  }
 
+.B-background {
+    background-color: #f6fafc;
+    width: 370px;
+    height:790px;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 30px auto;
+    margin-left:700px;
+    margin-bottom:0px;
+    
+}
 
+.basic-descrip{
+    font-size:30px;
+}
+
+.start-bottom
 
