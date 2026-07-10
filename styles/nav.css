@@ -143,3 +143,52 @@ header nav ul li a{
 
 }
 
+.std-card{
+    background-color: #f6fafc;
+    position: relative;
+        width: 460px;
+        height: 780px;
+        padding: 20px;
+        border-radius: 20px;
+        margin: 30px auto;
+        margin-left: 1600px;
+        margin-top:-820px;
+        margin-bottom: 0px;
+        box-shadow: 0px 5px 20px;
+}
+
+.Standard{
+    color: rgb(0, 128, 128);
+    
+        margin: 150px;
+        margin-top: 40px;
+        margin-left: 0px;
+        margin-bottom: 0px;
+        font-size: 45px;
+}
+
+.PP{
+    font-size: 30px;
+        margin-bottom: 0px;
+        margin-top: 5px;
+}
+
+
+
+.start-button02{
+    background-color: rgb(0, 128, 128);
+        border-radius: 10px;
+        width: 335px;
+        color: white;
+        font-size: 25px;
+        text-align: center;
+        padding: 15px;
+        margin-top:390px;
+        margin-left: 50px;
+}
+
+
+.start-button02:hover{
+    background-color:rgb(6, 168, 168);
+    cursor: pointer;
+}
